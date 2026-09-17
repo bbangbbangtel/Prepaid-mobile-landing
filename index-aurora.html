@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>빵빵통신 — 편의점 유심으로 시작하는 선불폰 비대면 개통</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="빵빵통신">
+<meta property="og:title" content="빵빵통신 — 편의점 유심으로 시작하는 선불폰 비대면 개통">
+<meta property="og:description" content="편의점에서 유심 사고, 온라인으로 개통 끝. KT·LG U+ 선불 유심, 신용조회 없이 당일 개통.">
+<meta property="og:image" content="https://bbangbbangtel.github.io/Prepaid-mobile-landing/og-image.jpg">
+<meta property="og:url" content="https://bbangbbangtel.github.io/Prepaid-mobile-landing/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="빵빵통신 — 편의점 유심으로 시작하는 선불폰 비대면 개통">
+<meta name="twitter:description" content="편의점에서 유심 사고, 온라인으로 개통 끝. KT·LG U+ 선불 유심, 신용조회 없이 당일 개통.">
+<meta name="twitter:image" content="https://bbangbbangtel.github.io/Prepaid-mobile-landing/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.47.0/dist/tabler-icons.min.css">
+<style>
+  :root{
+    --primary:#533afd;
+    --primary-deep:#4434d4;
+    --primary-press:#2e2b8c;
+    --primary-soft:#665efd;
+    --primary-subdued:#b9b9f9;
+    --brand-dark-900:#1c1e54;
+    --ruby:#ea2261;
+    --magenta:#f96bee;
+    --lemon:#9b6829;
+
+    --ink:#1c1e54;
+    --ink-2:#150f42;
+    --paper:#ffffff;
+    --paper-2:#f6f9fc;
+    --stamp:#533afd;
+    --stamp-dark:#4434d4;
+    --mint:#ea2261;
+    --mint-dark:#c81a52;
+    --text-on-ink:#ffffff;
+    --text-on-ink-muted:#9aa3d1;
+    --text-ink:#0d253d;
+    --text-ink-muted:#64748d;
+    --line:#e3e8ee;
+    --line-ink:rgba(255,255,255,0.14);
+    --radius-card:12px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--text-ink);
+    font-family:'Inter','Noto Sans KR',sans-serif;
+    font-weight:300;
+    font-feature-settings:"ss01";
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:'Inter','Noto Sans KR',monospace;font-feature-settings:"tnum";}
+  .display{font-family:'Inter','Noto Sans KR',sans-serif;font-weight:300;letter-spacing:-0.02em;}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px;}
+
+  /* ---------- nav ---------- */
+  .nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,0.86);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;}
+  .brand{display:flex;align-items:center;gap:10px;font-family:'Inter','Noto Sans KR',sans-serif;font-weight:500;font-size:20px;letter-spacing:-0.02em;color:var(--text-ink);}
+  .brand-dot{width:10px;height:10px;background:var(--stamp);border-radius:50%;}
+  .nav-cta{
+    background:var(--stamp);color:var(--text-on-ink);
+    padding:8px 18px;border-radius:9999px;font-size:14px;font-weight:500;
+    border:1px solid var(--stamp);
+  }
+  .nav-cta:hover{background:var(--primary-press);border-color:var(--primary-press);}
+
+  /* ---------- hero ---------- */
+  .hero{
+    padding:96px 0 64px;position:relative;overflow:hidden;
+    background:
+      radial-gradient(ellipse 620px 380px at 8% -8%, rgba(155,104,41,0.16), transparent 60%),
+      radial-gradient(ellipse 560px 420px at 32% -14%, rgba(249,107,238,0.20), transparent 60%),
+      radial-gradient(ellipse 680px 480px at 62% -10%, rgba(83,58,253,0.20), transparent 62%),
+      radial-gradient(ellipse 520px 400px at 90% -6%, rgba(234,34,97,0.16), transparent 60%),
+      linear-gradient(180deg, #fbf7ee 0%, #ffffff 78%);
+  }
+  .hero .wrap{display:block;max-width:720px;position:relative;z-index:1;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:'Inter','Noto Sans KR',sans-serif;font-size:13px;font-weight:500;
+    color:var(--primary-deep);background:rgba(83,58,253,0.10);
+    padding:6px 14px;border-radius:9999px;margin-bottom:22px;letter-spacing:0.01em;
+  }
+  h1{
+    font-family:'Inter','Noto Sans KR',sans-serif;font-weight:300;
+    font-size:48px;line-height:1.15;letter-spacing:-0.02em;
+    color:var(--text-ink);margin-bottom:20px;
+  }
+  h1 .accent{color:var(--stamp);}
+  .hero-sub{font-size:17px;color:var(--text-ink-muted);max-width:480px;margin-bottom:32px;}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;}
+  .btn-primary{
+    background:var(--stamp);color:#fff;padding:14px 26px;border-radius:9999px;
+    font-weight:500;font-size:15px;display:inline-block;border:none;
+  }
+  .btn-primary:hover{background:var(--primary-press);}
+  .btn-secondary{
+    background:transparent;color:var(--stamp);padding:14px 26px;border-radius:9999px;
+    font-weight:500;font-size:15px;border:1.5px solid var(--stamp);display:inline-block;
+  }
+  .btn-secondary:hover{background:rgba(83,58,253,0.06);}
+
+  /* dashboard mockup visual (replaces receipt) */
+  .receipt{
+    background:var(--brand-dark-900);color:var(--text-on-ink);
+    border-radius:16px;
+    padding:26px 24px 20px;
+    box-shadow:rgba(0,55,112,0.08) 0 8px 24px, rgba(0,55,112,0.04) 0 2px 6px;
+    position:relative;
+    font-family:'Inter','Noto Sans KR',sans-serif;
+  }
+  .receipt-head{text-align:center;font-family:'Inter',sans-serif;font-weight:500;font-size:16px;letter-spacing:0.04em;margin-bottom:4px;}
+  .receipt-sub{text-align:center;font-size:11px;color:var(--text-on-ink-muted);margin-bottom:18px;}
+  .receipt-line{display:flex;justify-content:space-between;font-size:13px;padding:8px 0;border-top:1px solid rgba(255,255,255,0.12);}
+  .receipt-line:first-of-type{border-top:none;}
+  .receipt-line b{font-weight:500;font-feature-settings:"tnum";}
+  .receipt-total{
+    display:flex;justify-content:space-between;font-size:14px;font-weight:500;
+    padding-top:14px;margin-top:8px;border-top:1px solid rgba(255,255,255,0.24);
+    font-feature-settings:"tnum";
+  }
+  .barcode{
+    margin-top:18px;height:36px;
+    background:repeating-linear-gradient(90deg, rgba(255,255,255,0.7) 0 2px, transparent 2px 4px, rgba(255,255,255,0.7) 4px 6px, transparent 6px 9px);
+    opacity:0.6;border-radius:4px;
+  }
+  .barcode-label{text-align:center;font-size:10px;letter-spacing:0.3em;margin-top:6px;color:var(--text-on-ink-muted);}
+
+  /* ---------- divider ---------- */
+  .perf-divider{height:1px;background:var(--line);}
+
+  /* ---------- steps strip ---------- */
+  .steps-strip{background:var(--brand-dark-900);color:var(--text-on-ink);padding:56px 0;}
+  .steps-strip .kicker{
+    font-family:'Inter','Noto Sans KR',sans-serif;font-size:13px;font-weight:500;color:var(--primary-subdued);
+    letter-spacing:0.04em;margin-bottom:10px;
+  }
+  .steps-strip h2{font-family:'Inter','Noto Sans KR',sans-serif;font-size:28px;font-weight:300;margin-bottom:36px;letter-spacing:-0.01em;}
+  .steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative;}
+  .step{padding:0 20px;position:relative;}
+  .step:not(:last-child)::after{
+    content:"→";position:absolute;right:-14px;top:6px;color:var(--primary-subdued);font-size:20px;
+  }
+  .step-num{font-family:'Inter','Noto Sans KR',sans-serif;font-size:13px;color:var(--text-on-ink-muted);margin-bottom:10px;}
+  .step-title{font-family:'Inter','Noto Sans KR',sans-serif;font-size:19px;font-weight:500;margin-bottom:8px;}
+  .step-desc{font-size:14px;color:var(--text-on-ink-muted);}
+
+  /* ---------- section generic ---------- */
+  section.block{padding:72px 0;}
+  .section-tag{
+    font-family:'Inter','Noto Sans KR',sans-serif;font-size:13px;font-weight:500;color:var(--primary-deep);
+    letter-spacing:0.04em;margin-bottom:12px;
+  }
+  h2.block-title{
+    font-family:'Inter','Noto Sans KR',sans-serif;font-size:32px;font-weight:300;
+    letter-spacing:-0.01em;margin-bottom:14px;color:var(--text-ink);
+  }
+  .block-desc{color:var(--text-ink-muted);max-width:560px;font-size:15.5px;margin-bottom:44px;}
+
+  /* platform how-to */
+  .howto-list{display:flex;flex-direction:column;gap:0;}
+  .howto-item{
+    display:grid;grid-template-columns:64px 1fr;gap:22px;
+    padding:26px 0;border-top:1px solid var(--line);
+  }
+  .howto-item:last-child{border-bottom:1px solid var(--line);}
+  .howto-num{font-family:'Inter','Noto Sans KR',sans-serif;font-size:30px;font-weight:300;color:var(--stamp);}
+  .howto-title{font-size:17px;font-weight:500;margin-bottom:6px;}
+  .howto-desc{color:var(--text-ink-muted);font-size:14.5px;max-width:620px;}
+
+  /* usim cards */
+  .usim-photo-single{
+    border:1px solid var(--line);border-radius:var(--radius-card);overflow:hidden;
+    margin-bottom:20px;box-shadow:rgba(0,55,112,0.06) 0 1px 3px;
+    background:var(--paper-2);
+    display:flex;justify-content:center;align-items:center;
+  }
+  .usim-photo-single img{width:auto;max-width:100%;max-height:480px;object-fit:contain;display:block;}
+  .usim-split{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  .usim-split-head{
+    display:flex;align-items:center;gap:8px;font-size:15.5px;font-weight:600;margin-bottom:12px;color:var(--text-ink);
+  }
+  .usim-split-head b{margin-left:auto;color:var(--stamp);font-feature-settings:"tnum";font-weight:600;}
+  .dot-kt{width:10px;height:10px;border-radius:50%;background:#2a9d8f;flex-shrink:0;}
+  .dot-lg{width:10px;height:10px;border-radius:50%;background:var(--ruby);flex-shrink:0;}
+  .usim-detail{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius-card);padding:18px;}
+  .usim-info p{color:var(--text-ink-muted);font-size:15px;margin-bottom:14px;}
+  .usim-info ul, .usim-detail ul{margin:0;padding-left:0;list-style:none;}
+  .usim-info li, .usim-detail li{
+    display:flex;gap:8px;font-size:13.5px;color:var(--text-ink);padding:8px 0;border-top:1px solid var(--line);
+  }
+  .usim-info li:first-child, .usim-detail li:first-child{border-top:none;}
+  .usim-info li .dot, .usim-detail li .dot{color:var(--mint-dark);font-weight:700;}
+
+  /* pricing */
+  .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+  .price-card{
+    background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-card);
+    padding:26px 22px;position:relative;box-shadow:rgba(0,55,112,0.06) 0 1px 3px;
+  }
+  .price-card.featured{border:2px solid var(--stamp);}
+  .badge{
+    position:absolute;top:-13px;left:22px;background:var(--primary-subdued);color:var(--primary-deep);
+    font-size:11.5px;font-weight:700;padding:5px 12px;border-radius:9999px;
+  }
+  .price-name{font-family:'Inter','Noto Sans KR',sans-serif;font-size:18px;font-weight:500;margin-bottom:6px;}
+  .price-value{font-family:'Inter','Noto Sans KR',sans-serif;font-size:30px;font-weight:300;margin-bottom:2px;font-feature-settings:"tnum";letter-spacing:-0.01em;}
+  .price-value span{font-size:14px;font-weight:400;color:var(--text-ink-muted);font-family:'Noto Sans KR',sans-serif;}
+  .price-note{font-size:12px;color:var(--text-ink-muted);margin-bottom:18px;}
+  .price-specs{list-style:none;display:flex;flex-direction:column;gap:9px;}
+  .price-specs li{font-size:13.5px;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:9px;font-feature-settings:"tnum";}
+  .price-specs li:first-child{border-top:none;padding-top:0;}
+  .price-specs b{font-weight:600;}
+  .price-disclaimer{
+    margin-top:20px;font-size:12.5px;color:var(--text-ink-muted);
+    background:var(--canvas-cream, #f5e9d4);border:1px solid var(--line);
+    padding:12px 14px;border-radius:10px;
+  }
+
+  /* howto v2 */
+  .howto-v2{display:flex;flex-direction:column;}
+  .howto-row{
+    display:grid;
+    grid-template-columns:40px 1fr;
+    align-items:center;gap:18px;
+    padding:20px 0;border-top:1px solid var(--line);position:relative;
+  }
+  .howto-row:last-child{border-bottom:1px solid var(--line);}
+  .howto-line{
+    position:absolute;left:19px;top:-1px;bottom:-1px;width:2px;
+    background:repeating-linear-gradient(180deg, var(--line) 0 6px, transparent 6px 11px);
+  }
+  .howto-row:first-child .howto-line{top:50%;}
+  .howto-row:last-child .howto-line{bottom:50%;}
+  .howto-badge{
+    width:40px;height:40px;border-radius:50%;background:var(--stamp);color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Inter','Noto Sans KR',sans-serif;font-weight:500;font-size:16px;
+    z-index:1;
+  }
+  .howto-icon{
+    width:48px;height:48px;border-radius:12px;background:var(--paper-2);
+    border:1px solid var(--line);display:flex;align-items:center;justify-content:center;
+    font-size:21px;color:var(--stamp);
+  }
+  .howto-copy .howto-title{font-size:15.5px;font-weight:500;margin-bottom:4px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+  .howto-done{
+    display:inline-flex;align-items:center;gap:4px;
+    background:rgba(83,58,253,0.10);color:var(--primary-deep);
+    font-size:11px;font-weight:600;padding:4px 9px;border-radius:9999px;
+  }
+  .howto-copy .howto-desc{font-size:13px;color:var(--text-ink-muted);line-height:1.5;}
+  .howto-preview{
+    background:var(--brand-dark-900);border-radius:12px;padding:12px 14px;
+    font-family:'Inter','Noto Sans KR',sans-serif;
+  }
+  .preview-label{font-size:10.5px;color:var(--text-on-ink-muted);letter-spacing:0.05em;margin-bottom:8px;}
+  .preview-row{display:flex;justify-content:space-between;font-size:12.5px;color:var(--text-on-ink);padding:4px 0;font-feature-settings:"tnum";}
+  .chip-row{display:flex;gap:6px;flex-wrap:wrap;}
+  .chip{
+    background:rgba(255,255,255,0.08);color:var(--text-on-ink);
+    font-size:11.5px;padding:5px 10px;border-radius:9999px;border:1px solid rgba(255,255,255,0.14);
+  }
+  .chip.on{background:var(--primary-soft);color:#fff;border-color:var(--primary-soft);font-weight:600;}
+  .howto-check{
+    display:flex;align-items:center;justify-content:center;gap:5px;
+    background:rgba(83,58,253,0.10);color:var(--primary-deep);
+    font-size:12.5px;font-weight:600;padding:8px 10px;border-radius:9999px;
+  }
+  .howto-footer-note{
+    display:flex;align-items:center;gap:8px;justify-content:center;
+    margin-top:28px;padding:14px;border-radius:9999px;
+    background:var(--brand-dark-900);color:var(--primary-subdued);font-size:13px;font-weight:400;
+  }
+  @media (max-width:760px){
+    .howto-row{grid-template-columns:40px 1fr;row-gap:10px;}
+    .howto-badge{grid-area:unset;}
+    .howto-copy{grid-area:unset;}
+  }
+
+  /* faq */
+  .faq-item{border-top:1px solid var(--line);}
+  .faq-item:last-child{border-bottom:1px solid var(--line);}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:20px 0;font-size:15.5px;font-weight:500;color:var(--text-ink);
+    display:flex;justify-content:space-between;align-items:center;font-family:inherit;
+  }
+  .faq-q .plus{font-family:'Inter',sans-serif;font-size:20px;font-weight:300;color:var(--stamp);transition:transform 0.2s;}
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height 0.25s ease;}
+  .faq-a p{padding:0 0 20px;color:var(--text-ink-muted);font-size:14.5px;max-width:640px;}
+
+  /* footer cta */
+  .footer{background:var(--brand-dark-900);color:var(--text-on-ink);padding:64px 0 40px;}
+  .footer-inner{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px;margin-bottom:40px;}
+  .footer h2{font-family:'Inter','Noto Sans KR',sans-serif;font-size:28px;font-weight:300;max-width:480px;letter-spacing:-0.01em;}
+  .footer-links{display:flex;flex-direction:column;gap:8px;font-family:'Inter','Noto Sans KR',sans-serif;font-size:13.5px;}
+  .footer-links a{color:var(--primary-subdued);}
+  .footer-bottom{
+    border-top:1px solid var(--line-ink);padding-top:22px;
+    font-size:12px;color:var(--text-on-ink-muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+  }
+
+  @media (max-width:860px){
+    .steps-grid{grid-template-columns:1fr;gap:28px;}
+    .step:not(:last-child)::after{display:none;}
+    .usim-split{grid-template-columns:1fr;}
+    .usim-photo-single img{max-height:340px;}
+    .price-grid{grid-template-columns:1fr;}
+    h1{font-size:32px;}
+    h2.block-title{font-size:23px;letter-spacing:-0.01em;}
+    .footer-inner{align-items:flex-start;}
+    section.block{padding:28px 0;}
+    .plan-table{min-width:0 !important;}
+    .plan-table thead{display:none;}
+    .plan-table tbody tr{
+      display:block;border-top:none !important;border:1px solid var(--line);
+      border-radius:12px;padding:12px 14px;margin-bottom:10px;background:var(--paper-2);
+    }
+    .plan-table tbody td{display:flex;justify-content:space-between;align-items:center;padding:6px 0 !important;border:none !important;text-align:left !important;}
+    .plan-table tbody td::before{content:attr(data-label);color:var(--text-ink-muted);font-size:12px;font-weight:500;}
+    .plan-table tbody td:first-child::before{content:none;}
+    .plan-table tbody td:first-child{font-size:15px;padding-bottom:8px !important;border-bottom:1px dashed var(--line) !important;margin-bottom:6px;}
+  }
+</style>
+<style>
+/* Aurora redesign: content, links, images, and scripts remain unchanged. */
+:root{
+  --primary:#1a9f91;
+  --primary-deep:#08776d;
+  --primary-press:#055d56;
+  --primary-soft:#65d6c8;
+  --primary-subdued:#b8eee5;
+  --brand-dark-900:#0d2433;
+  --ruby:#f06c4d;
+  --magenta:#dd8bff;
+  --lemon:#d4a838;
+  --ink:#0d2433;
+  --ink-2:#071824;
+  --paper:#ffffff;
+  --paper-2:#f3f8f8;
+  --stamp:#15998d;
+  --stamp-dark:#08776d;
+  --mint:#15998d;
+  --mint-dark:#08776d;
+  --text-on-ink:#f8fffe;
+  --text-on-ink-muted:#b5cbc8;
+  --text-ink:#132c38;
+  --text-ink-muted:#657a82;
+  --line:#dce9e7;
+  --radius-card:18px;
+}
+body{font-family:"Noto Sans KR","Pretendard","Malgun Gothic",sans-serif;font-weight:400;background:#fff;color:var(--text-ink);line-height:1.75;}
+.wrap{max-width:1120px;padding:0 30px;}
+.nav{background:rgba(255,255,255,.9);border-bottom:1px solid rgba(13,36,51,.08);box-shadow:0 4px 18px rgba(13,36,51,.03);}
+.nav .wrap{height:74px;}
+.brand{font-family:"Noto Sans KR","Malgun Gothic",sans-serif;font-size:21px;font-weight:800;letter-spacing:-.045em;color:var(--ink);}
+.brand-dot{width:11px;height:11px;background:linear-gradient(135deg,#65d6c8,#15998d);box-shadow:0 0 0 5px rgba(21,153,141,.1);}
+.nav-cta,.btn-primary{background:linear-gradient(135deg,#1a9f91,#08776d);box-shadow:0 9px 18px rgba(8,119,109,.18);font-weight:700;transition:transform .2s ease,box-shadow .2s ease;}
+.nav-cta{padding:10px 18px;border-radius:10px;}
+.nav-cta:hover,.btn-primary:hover{background:linear-gradient(135deg,#08776d,#055d56);transform:translateY(-2px);box-shadow:0 13px 22px rgba(8,119,109,.22);}
+.hero{padding:112px 0 84px;background:radial-gradient(circle at 80% 15%,rgba(101,214,200,.32),transparent 23%),radial-gradient(circle at 8% 85%,rgba(240,108,77,.17),transparent 25%),linear-gradient(135deg,#f3fbfa 0%,#fff 52%,#f8fcfc 100%);}
+.hero .wrap{max-width:1120px;}
+.hero .wrap>div{max-width:690px;padding:42px 0;}
+.eyebrow{font-size:13px;font-weight:800;color:var(--primary-deep);background:#e1f6f2;border:1px solid #b9e8e0;padding:7px 13px;border-radius:8px;margin-bottom:20px;}
+h1{font-family:"Noto Sans KR","Malgun Gothic",sans-serif;font-size:54px;line-height:1.28;font-weight:900;letter-spacing:-.06em;color:var(--ink);margin-bottom:22px;}
+h1 .accent{color:var(--primary);}
+.hero-sub{font-size:18px;line-height:1.85;color:#527078;max-width:550px;margin-bottom:34px;}
+.btn-primary,.btn-secondary{padding:15px 25px;border-radius:11px;font-size:15px;}
+.btn-secondary{border:1px solid #b7dcd7;color:var(--primary-deep);background:#fff;font-weight:700;transition:background .2s ease,transform .2s ease;}
+.btn-secondary:hover{background:#e9f7f5;transform:translateY(-2px);}
+.steps-strip{padding:70px 0;background:linear-gradient(135deg,#0d2433,#123b49);}
+.steps-strip .kicker,.section-tag{font-size:12px;font-weight:800;letter-spacing:.13em;color:var(--primary-soft);}
+.steps-strip h2{font-family:"Noto Sans KR","Malgun Gothic",sans-serif;font-size:32px;font-weight:800;letter-spacing:-.045em;margin-bottom:42px;}
+.steps-grid{gap:18px;}
+.step{padding:24px;border:1px solid rgba(184,238,229,.22);border-radius:16px;background:rgba(255,255,255,.055);}
+.step:not(:last-child)::after{display:none;}
+.step-num{font-size:12px;font-weight:700;color:var(--primary-soft);margin-bottom:14px;}
+.step-title{font-family:"Noto Sans KR","Malgun Gothic",sans-serif;font-size:20px;font-weight:800;margin-bottom:8px;}
+.step-desc{font-size:14px;line-height:1.7;color:var(--text-on-ink-muted);}
+section.block{padding:94px 0;}
+section.block:nth-of-type(even){background:#f7fbfa;}
+.section-tag{color:var(--primary-deep);margin-bottom:10px;}
+h2.block-title{font-family:"Noto Sans KR","Malgun Gothic",sans-serif;font-size:36px;line-height:1.35;font-weight:900;letter-spacing:-.055em;margin-bottom:16px;}
+.block-desc{font-size:16px;line-height:1.8;color:var(--text-ink-muted);margin-bottom:38px;}
+.howto-item{grid-template-columns:76px 1fr;gap:24px;padding:30px 24px;border:1px solid var(--line);border-bottom:none;background:#fff;}
+.howto-item:first-child{border-radius:16px 16px 0 0;}
+.howto-item:last-child{border-radius:0 0 16px 16px;border-bottom:1px solid var(--line);}
+.howto-num{font-size:34px;font-weight:900;color:var(--primary);}
+.howto-title{font-size:18px;font-weight:800;}
+.howto-desc{font-size:15px;line-height:1.75;}
+.usim-photo-single,.usim-detail,.price-card{border-color:#d9e8e5;border-radius:18px;box-shadow:0 10px 26px rgba(13,36,51,.055);}
+.usim-detail{padding:22px;background:#fff;}
+.usim-split-head{font-size:16px;font-weight:800;}
+.price-grid{gap:20px;}
+.price-card{padding:28px 24px;}
+.price-card.featured{border:2px solid var(--primary);box-shadow:0 15px 34px rgba(21,153,141,.14);}
+.badge{background:#dff6f2;color:#08776d;font-weight:800;border-radius:8px;}
+.price-name{font-size:19px;font-weight:800;}
+.price-value{font-size:34px;font-weight:900;color:var(--ink);}
+.price-disclaimer{background:#fff9ea;border-color:#f2dfaa;border-radius:12px;line-height:1.7;}
+.howto-row{padding:23px 16px;}
+.howto-badge{background:linear-gradient(135deg,#1a9f91,#08776d);box-shadow:0 6px 12px rgba(8,119,109,.18);}
+.howto-icon{background:#edf9f7;border-color:#ccebe6;color:var(--primary-deep);}
+.howto-copy .howto-title{font-weight:800;}
+.howto-done,.howto-check{background:#e1f6f2;color:var(--primary-deep);font-weight:800;}
+.howto-preview,.howto-footer-note{background:#113746;border-radius:14px;}
+.faq-item{border-color:var(--line);}
+.faq-q{padding:23px 8px;font-size:16px;font-weight:800;}
+.faq-q .plus{color:var(--primary);font-weight:500;}
+.faq-a p{font-size:15px;line-height:1.8;}
+.footer{background:linear-gradient(135deg,#0b202d,#123c48);padding:78px 0 34px;}
+.footer h2{font-family:"Noto Sans KR","Malgun Gothic",sans-serif;font-size:32px;line-height:1.45;font-weight:800;letter-spacing:-.045em;}
+.footer-links a{color:var(--primary-soft);}
+@media (max-width:860px){
+  .wrap{padding:0 20px;}
+  .nav .wrap{height:64px;}
+  .nav-cta{padding:9px 13px;font-size:13px;}
+  .hero{padding:58px 0 48px;}
+  .hero .wrap>div{padding:12px 0;}
+  h1{font-size:35px;line-height:1.34;}
+  .hero-sub{font-size:16px;}
+  .steps-strip{padding:48px 0;}
+  .steps-strip h2,h2.block-title{font-size:27px;}
+  section.block{padding:60px 0;}
+  .step{padding:20px;}
+  .howto-item{grid-template-columns:52px 1fr;gap:14px;padding:22px 16px;}
+  .howto-num{font-size:27px;}
+  .footer{padding:56px 0 30px;}
+  .footer h2{font-size:26px;}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <div class="brand"><span class="brand-dot"></span>빵빵통신</div>
+    <a class="nav-cta" href="https://www.n-telecom.co.kr/bbangbbangtel" target="_blank" rel="noopener noreferrer">지금 개통하기</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">KT · LG U+ 선불 유심 · 신용조회 없음</span>
+      <h1>편의점에서 유심 사고,<br><span class="accent">온라인으로</span> 개통 끝.</h1>
+      <p class="hero-sub">신분증 촬영 몇 번이면 충분해요. 매장 방문 없이, 신용조회 없이, 당일 안에 선불폰 개통이 완료됩니다.</p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://www.n-telecom.co.kr/bbangbbangtel" target="_blank" rel="noopener noreferrer">N플랫폼 바로가기</a>
+        <a class="btn-secondary" href="#howto">개통 방법 보기</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="steps-strip">
+  <div class="wrap">
+    <div class="kicker">HOW IT WORKS</div>
+    <h2>딱 세 단계면 끝나요</h2>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-num">STEP 01</div>
+        <div class="step-title">편의점에서 유심 구매</div>
+        <div class="step-desc">CU · GS25 · 세븐일레븐 · 이마트24에서 KT 선불 유심을 구매합니다.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">STEP 02</div>
+        <div class="step-title">N플랫폼 온라인 인증</div>
+        <div class="step-desc">접속 후 신분증 촬영과 유심 정보 입력으로 본인 인증을 진행합니다.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">STEP 03</div>
+        <div class="step-title">요금제 선택 후 당일 개통</div>
+        <div class="step-desc">원하는 요금제를 고르면 신청 당일 개통이 완료됩니다.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="howto">
+  <div class="wrap">
+    <div class="section-tag">PLATFORM GUIDE</div>
+    <h2 class="block-title">빵빵통신 N플랫폼 사용법</h2>
+    <p class="block-desc">회원가입 없이도 진행할 수 있는 간단한 흐름이에요. 아래 순서대로만 따라오시면 됩니다.</p>
+
+    <div class="howto-v2">
+      <div class="howto-row">
+        <div class="howto-line"></div>
+        <div class="howto-badge">1</div>
+        <div class="howto-copy">
+          <div class="howto-title">통신사 선택 (K망 · L망) <span class="howto-done" style=""><i class="ti ti-check"></i>완료</span></div>
+          <div class="howto-desc">N플랫폼에 접속해서 KT(K망) 또는 LG U+(L망) 중 개통하려는 통신사를 선택하세요. 구매한 유심과 같은 통신사를 선택해야 해요.</div>
+        </div>
+        </div>
+
+      <div class="howto-row">
+        <div class="howto-line"></div>
+        <div class="howto-badge">2</div>
+        <div class="howto-copy">
+          <div class="howto-title">가입정보 입력 <span class="howto-done" style=""><i class="ti ti-check"></i>완료</span></div>
+          <div class="howto-desc">가입유형(신규 · 번호이동), 고객유형을 선택하고 신분증 정보와 연락처를 입력하세요.</div>
+        </div>
+        </div>
+
+      <div class="howto-row">
+        <div class="howto-line"></div>
+        <div class="howto-badge">3</div>
+        <div class="howto-copy">
+          <div class="howto-title">안면인증 <span class="howto-done" style=""><i class="ti ti-check"></i>완료</span></div>
+          <div class="howto-desc">QR코드 스캔이 가장 편리하고, 그 다음으로는 문자로 URL 받기가 편해요. 편한 방법을 골라 안면인증을 진행하세요.</div>
+        </div>
+        </div>
+
+      <div class="howto-row">
+        <div class="howto-line"></div>
+        <div class="howto-badge">4</div>
+        <div class="howto-copy">
+          <div class="howto-title">간편인증서로 본인 확인 <span class="howto-done" style=""><i class="ti ti-check"></i>완료</span></div>
+          <div class="howto-desc">카카오톡, PASS, 신한은행, KB국민은행 등으로 본인 명의 휴대폰 인증을 진행하세요.</div>
+        </div>
+        </div>
+
+      <div class="howto-row">
+        <div class="howto-line"></div>
+        <div class="howto-badge">5</div>
+        <div class="howto-copy">
+          <div class="howto-title">유심번호 입력 <span class="howto-done" style=""><i class="ti ti-check"></i>완료</span></div>
+          <div class="howto-desc">편의점에서 구매한 유심 뒷면의 일련번호(F 제외 19자리)를 입력하세요.</div>
+        </div>
+        </div>
+
+      <div class="howto-row">
+        <div class="howto-line"></div>
+        <div class="howto-badge">6</div>
+        <div class="howto-copy">
+          <div class="howto-title">요금제 · 납부방법 선택 <span class="howto-done" style=""><i class="ti ti-check"></i>완료</span></div>
+          <div class="howto-desc">원하는 요금제와 후불 자동이체 또는 선불 충전 방식을 선택하세요.</div>
+        </div>
+        </div>
+
+      <div class="howto-row">
+        <div class="howto-line"></div>
+        <div class="howto-badge">7</div>
+        <div class="howto-copy">
+          <div class="howto-title">유심 장착 후 재부팅 <span class="howto-done" style="background:rgba(83,58,253,0.10);color:var(--stamp-dark);"><i class="ti ti-confetti"></i>개통완료</span></div>
+          <div class="howto-desc">셀프개통 신청을 누른 뒤 유심을 휴대폰에 장착하고 재부팅하면 개통이 완료됩니다. 재부팅 후에도 개통이 안 되어 있다면 2~3회 더 재부팅해 주세요.</div>
+        </div>
+        </div>
+    </div>
+
+    <div class="howto-footer-note"><i class="ti ti-bolt"></i>모든 과정은 비대면으로 진행되며, 약 5분이면 셀프개통이 완료됩니다.</div>
+
+    <div class="usim-info" style="margin-top:36px;padding-top:28px;border-top:1px solid var(--line);">
+      <p style="font-weight:700;color:var(--text-ink);margin-bottom:10px;">결제 방식 안내</p>
+      <ul>
+        <li><span class="dot">·</span>후불 자동이체: 등록한 은행 계좌나 신용카드로 매달 정해진 결제일에 요금이 자동으로 빠져나갑니다.</li>
+        <li><span class="dot">·</span>선불 요금충전 · K망(KT): 충전한 금액에서 매일매일 하루치 요금이 차감됩니다.</li>
+        <li><span class="dot">·</span>선불 요금충전 · L망(LG U+): 한 달치 요금을 한 번에 미리 지불하고 사용하는 월 단위 선차감 방식입니다.</li>
+      </ul>
+      <div style="margin-top:14px;padding:20px 22px;border-radius:14px;background:rgba(83,58,253,0.06);border:1.5px solid var(--stamp);">
+        <div style="font-size:15px;font-weight:600;color:var(--text-ink);margin-bottom:6px;">위 결제 방식이 어려운 분은 <a href="https://www.n-telecom.co.kr/bbangbbangtel" target="_blank" rel="noopener noreferrer" style="color:var(--stamp);text-decoration:underline;">아래 링크</a>나 연락처로 문의 주세요.</div>
+        <div style="font-size:16px;font-weight:700;color:var(--stamp);">연락처 <a href="tel:010-4191-1918" style="color:var(--stamp);text-decoration:underline;">010-4191-1918</a> · 카카오톡 <a href="http://pf.kakao.com/_nQXxdn/chat" style="color:var(--stamp);text-decoration:underline;">1:1 문의하기</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="perf-divider"></div>
+
+<section class="block">
+  <div class="wrap">
+    <div class="section-tag">USIM GUIDE</div>
+    <h2 class="block-title">편의점에서 파는 유심</h2>
+    <p class="block-desc">통신사에 따라 유심 종류가 달라요. 원하는 통신사에 맞춰 구매처를 확인하세요.</p>
+
+    <div class="usim-photo-single">
+      <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;width:100%;padding:18px;">
+        <img src="바로유심.jpg" alt="KT 바로유심" style="width:100%;height:320px;object-fit:contain;background:#fff;border-radius:12px;">
+        <img src="원칩.jpg" alt="LG U+ 모두의 원칩" style="width:100%;height:320px;object-fit:contain;background:#fff;border-radius:12px;">
+      </div>
+    </div>
+
+    <div class="usim-split">
+      <div class="usim-detail">
+        <div class="usim-split-head"><span class="dot-kt"></span>KT 바로유심 <b>8,800원</b></div>
+        <ul>
+          <li><span class="dot">·</span>구매처: 이마트24, CU, GS25, 세븐일레븐</li>
+          <li><span class="dot">·</span>KT 알뜰폰과 KT 요금제 둘 다 가입 가능한 공용유심입니다.</li>
+        </ul>
+      </div>
+      <div class="usim-detail">
+        <div class="usim-split-head"><span class="dot-lg"></span>LG 모두의 원칩 <b>8,800원</b></div>
+        <ul>
+          <li><span class="dot">·</span>구매처: 이마트24, 스토리웨이(지하철·철도역), 배민B마트</li>
+          <li><span class="dot">·</span>U+ 알뜰폰과 U+ 요금제를 모두 개통할 수 있는 공용유심입니다.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="price-disclaimer" style="margin-top:28px;">유심 교환 및 환불은 구매일로부터 30일 이내에만 가능하며, 구매처별로 규정이 다를 수 있어 반드시 구매하신 곳으로 문의해야 합니다. 문의 시 구매처, 구매일시, 유심 모델명, 유심 일련번호를 미리 확인해두면 편해요.</div>
+  </div>
+</section>
+
+<div class="perf-divider"></div>
+
+<section class="block">
+  <div class="wrap">
+    <div class="section-tag">PLAN GUIDE</div>
+    <h2 class="block-title">선불 요금제 안내</h2>
+    <p class="block-desc">KT와 LG U+ 요금제를 나눠서 정리했어요. 가장 저렴한 요금제부터 확인해보세요.</p>
+
+    <p style="font-family:'Inter','Noto Sans KR',sans-serif;font-weight:500;font-size:17px;margin-bottom:16px;">KT 선불요금제</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:560px;margin:0 auto;">
+      <div style="background:var(--paper);border:2px solid var(--stamp);border-radius:var(--radius-card);padding:18px 18px 16px;box-shadow:rgba(0,55,112,0.06) 0 1px 3px;">
+        <div style="font-size:14.5px;font-weight:600;margin-bottom:8px;">선불 LTE 기본1<span class="badge" style="position:static;display:inline-block;margin-left:6px;font-size:10px;padding:2px 7px;">최저가</span></div>
+        <div style="font-family:'Inter','Noto Sans KR',sans-serif;font-weight:300;font-size:22px;font-feature-settings:'tnum';letter-spacing:-0.01em;margin-bottom:10px;">12,100원<br><span style="font-size:11px;color:var(--text-ink-muted);font-weight:400;">일 기본료 403원</span></div>
+        <div style="font-size:12.5px;color:var(--text-ink-muted);border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:4px;">
+          <div style="display:flex;justify-content:space-between;"><span>통화/문자</span><span style="color:var(--text-ink);">50분 / 30건</span></div>
+          <div style="display:flex;justify-content:space-between;"><span>데이터</span><span style="color:var(--text-ink);">300MB</span></div>
+        </div>
+      </div>
+      <div style="background:var(--paper);border:2px solid var(--stamp);border-radius:var(--radius-card);padding:18px 18px 16px;box-shadow:rgba(0,55,112,0.06) 0 1px 3px;">
+        <div style="font-size:14.5px;font-weight:600;margin-bottom:8px;">LTE 선불396 10.3GB<span class="badge" style="position:static;display:inline-block;margin-left:6px;font-size:10px;padding:2px 7px;">BEST</span></div>
+        <div style="font-family:'Inter','Noto Sans KR',sans-serif;font-weight:300;font-size:22px;font-feature-settings:'tnum';letter-spacing:-0.01em;margin-bottom:10px;">39,600원<br><span style="font-size:11px;color:var(--text-ink-muted);font-weight:400;">일 기본료 1,320원</span></div>
+        <div style="font-size:12.5px;color:var(--text-ink-muted);border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:4px;">
+          <div style="display:flex;justify-content:space-between;"><span>통화/문자</span><span style="color:var(--text-ink);">기본제공(부가/영상 30분)</span></div>
+          <div style="display:flex;justify-content:space-between;"><span>데이터</span><span style="color:var(--text-ink);">10.3GB + 3Mbps</span></div>
+        </div>
+      </div>
+      <div style="background:var(--paper);border:2px solid var(--stamp);border-radius:var(--radius-card);padding:18px 18px 16px;box-shadow:rgba(0,55,112,0.06) 0 1px 3px;">
+        <div style="font-size:14.5px;font-weight:600;margin-bottom:8px;">LTE 선불 459 20.3GB<span class="badge" style="position:static;display:inline-block;margin-left:6px;font-size:10px;padding:2px 7px;">BEST</span></div>
+        <div style="font-family:'Inter','Noto Sans KR',sans-serif;font-weight:300;font-size:22px;font-feature-settings:'tnum';letter-spacing:-0.01em;margin-bottom:10px;">45,900원<br><span style="font-size:11px;color:var(--text-ink-muted);font-weight:400;">일 기본료 1,530원</span></div>
+        <div style="font-size:12.5px;color:var(--text-ink-muted);border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:4px;">
+          <div style="display:flex;justify-content:space-between;"><span>통화/문자</span><span style="color:var(--text-ink);">기본제공(부가/영상 30분)</span></div>
+          <div style="display:flex;justify-content:space-between;"><span>데이터</span><span style="color:var(--text-ink);">20.3GB + 3Mbps</span></div>
+        </div>
+      </div>
+      <div style="background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-card);padding:18px 18px 16px;box-shadow:rgba(0,55,112,0.06) 0 1px 3px;">
+        <div style="font-size:14.5px;font-weight:600;margin-bottom:8px;">선불 300MB 라이트</div>
+        <div style="font-family:'Inter','Noto Sans KR',sans-serif;font-weight:300;font-size:22px;font-feature-settings:'tnum';letter-spacing:-0.01em;margin-bottom:10px;">33,000원<br><span style="font-size:11px;color:var(--text-ink-muted);">일 기본료 1,100원</span></div>
+        <div style="font-size:12.5px;color:var(--text-ink-muted);border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:4px;">
+          <div style="display:flex;justify-content:space-between;"><span>통화/문자</span><span style="color:var(--text-ink);">기본제공(부가/영상 30분)</span></div>
+          <div style="display:flex;justify-content:space-between;"><span>데이터</span><span style="color:var(--text-ink);">300MB + 1Mbps</span></div>
+        </div>
+      </div>
+      <div style="background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-card);padding:18px 18px 16px;box-shadow:rgba(0,55,112,0.06) 0 1px 3px;">
+        <div style="font-size:14.5px;font-weight:600;margin-bottom:8px;">선불 LTE 비디오</div>
+        <div style="font-family:'Inter','Noto Sans KR',sans-serif;font-weight:300;font-size:22px;font-feature-settings:'tnum';letter-spacing:-0.01em;margin-bottom:10px;">85,900원<br><span style="font-size:11px;color:var(--text-ink-muted);">일 기본료 2,863원</span></div>
+        <div style="font-size:12.5px;color:var(--text-ink-muted);border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:4px;">
+          <div style="display:flex;justify-content:space-between;"><span>통화/문자</span><span style="color:var(--text-ink);">기본제공(부가/영상 300분)</span></div>
+          <div style="display:flex;justify-content:space-between;"><span>데이터</span><span style="color:var(--text-ink);">100GB + 5Mbps</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="perf-divider" style="margin:40px 0;"></div>
+
+    <p style="font-family:'Inter','Noto Sans KR',sans-serif;font-weight:500;font-size:17px;margin-bottom:16px;">LG U+ 선불요금제</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:560px;margin:0 auto;">
+      <div style="background:var(--paper);border:2px solid var(--stamp);border-radius:var(--radius-card);padding:18px 18px 16px;box-shadow:rgba(0,55,112,0.06) 0 1px 3px;">
+        <div style="font-size:14.5px;font-weight:600;margin-bottom:8px;">L망 선불 LTE기본1<span class="badge" style="position:static;display:inline-block;margin-left:6px;font-size:10px;padding:2px 7px;">최저가</span></div>
+        <div style="font-family:'Inter','Noto Sans KR',sans-serif;font-weight:300;font-size:22px;font-feature-settings:'tnum';letter-spacing:-0.01em;margin-bottom:10px;">12,100원</div>
+        <div style="font-size:12.5px;color:var(--text-ink-muted);border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:4px;">
+          <div style="display:flex;justify-content:space-between;"><span>통화/문자</span><span style="color:var(--text-ink);">50분 / 30건</span></div>
+          <div style="display:flex;justify-content:space-between;"><span>데이터</span><span style="color:var(--text-ink);">300MB</span></div>
+        </div>
+      </div>
+      <div style="background:var(--paper);border:2px solid var(--stamp);border-radius:var(--radius-card);padding:18px 18px 16px;box-shadow:rgba(0,55,112,0.06) 0 1px 3px;">
+        <div style="font-size:14.5px;font-weight:600;margin-bottom:8px;">L망 선불396 10.3GB<span class="badge" style="position:static;display:inline-block;margin-left:6px;font-size:10px;padding:2px 7px;">BEST</span></div>
+        <div style="font-family:'Inter','Noto Sans KR',sans-serif;font-weight:300;font-size:22px;font-feature-settings:'tnum';letter-spacing:-0.01em;margin-bottom:10px;">39,600원</div>
+        <div style="font-size:12.5px;color:var(--text-ink-muted);border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:4px;">
+          <div style="display:flex;justify-content:space-between;"><span>통화/문자</span><span style="color:var(--text-ink);">기본제공(부가/영상 50분)</span></div>
+          <div style="display:flex;justify-content:space-between;"><span>데이터</span><span style="color:var(--text-ink);">10.3GB + 3Mbps</span></div>
+        </div>
+      </div>
+      <div style="background:var(--paper);border:2px solid var(--stamp);border-radius:var(--radius-card);padding:18px 18px 16px;box-shadow:rgba(0,55,112,0.06) 0 1px 3px;">
+        <div style="font-size:14.5px;font-weight:600;margin-bottom:8px;">L망 5G 선불 20GB+<span class="badge" style="position:static;display:inline-block;margin-left:6px;font-size:10px;padding:2px 7px;">BEST</span></div>
+        <div style="font-family:'Inter','Noto Sans KR',sans-serif;font-weight:300;font-size:22px;font-feature-settings:'tnum';letter-spacing:-0.01em;margin-bottom:10px;">46,400원</div>
+        <div style="font-size:12.5px;color:var(--text-ink-muted);border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:4px;">
+          <div style="display:flex;justify-content:space-between;"><span>통화/문자</span><span style="color:var(--text-ink);">기본제공(부가/영상 50분)</span></div>
+          <div style="display:flex;justify-content:space-between;"><span>데이터</span><span style="color:var(--text-ink);">20GB + 3Mbps</span></div>
+        </div>
+      </div>
+      <div style="background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-card);padding:18px 18px 16px;box-shadow:rgba(0,55,112,0.06) 0 1px 3px;">
+        <div style="font-size:14.5px;font-weight:600;margin-bottom:8px;">L망 선불 300MB 라이트</div>
+        <div style="font-family:'Inter','Noto Sans KR',sans-serif;font-weight:300;font-size:22px;font-feature-settings:'tnum';letter-spacing:-0.01em;margin-bottom:10px;">33,000원</div>
+        <div style="font-size:12.5px;color:var(--text-ink-muted);border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:4px;">
+          <div style="display:flex;justify-content:space-between;"><span>통화/문자</span><span style="color:var(--text-ink);">기본제공(영상/부가 50분)</span></div>
+          <div style="display:flex;justify-content:space-between;"><span>데이터</span><span style="color:var(--text-ink);">300MB + 1Mbps</span></div>
+        </div>
+      </div>
+      <div style="background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-card);padding:18px 18px 16px;box-shadow:rgba(0,55,112,0.06) 0 1px 3px;">
+        <div style="font-size:14.5px;font-weight:600;margin-bottom:8px;">L망 선불 매일5GB</div>
+        <div style="font-family:'Inter','Noto Sans KR',sans-serif;font-weight:300;font-size:22px;font-feature-settings:'tnum';letter-spacing:-0.01em;margin-bottom:10px;">85,900원</div>
+        <div style="font-size:12.5px;color:var(--text-ink-muted);border-top:1px solid var(--line);padding-top:8px;display:flex;flex-direction:column;gap:4px;">
+          <div style="display:flex;justify-content:space-between;"><span>통화/문자</span><span style="color:var(--text-ink);">기본제공(영상/부가 300분)</span></div>
+          <div style="display:flex;justify-content:space-between;"><span>데이터</span><span style="color:var(--text-ink);">매일 5GB + 5Mbps</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="price-disclaimer">요금제 구성과 가격은 변경될 수 있으니 신청 전 N플랫폼에서 최신 정보를 다시 확인해 주세요.</div>
+  </div>
+</section>
+
+<div class="perf-divider"></div>
+
+<section class="block">
+  <div class="wrap">
+    <div class="section-tag">FAQ</div>
+    <h2 class="block-title">자주 묻는 질문</h2>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">유심은 어디서 사야 하나요? <span class="plus">+</span></button>
+        <div class="faq-a"><p>KT 바로유심은 이마트24·CU·GS25·세븐일레븐, LG 모두의 원칩은 이마트24·스토리웨이·배민B마트에서 구매하실 수 있어요. 자세한 내용은 위 USIM GUIDE를 확인해 주세요.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">신용조회를 하나요? <span class="plus">+</span></button>
+        <div class="faq-a"><p>아니요, 별도의 신용조회 절차 없이 진행됩니다. 신용 상태와 관계없이 개통하실 수 있어요.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">외국인도 개통할 수 있나요? <span class="plus">+</span></button>
+        <div class="faq-a"><p>네, 가능합니다. 신분 확인 절차를 거쳐 내국인과 동일하게 비대면으로 개통하실 수 있습니다.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">개통까지 얼마나 걸리나요? <span class="plus">+</span></button>
+        <div class="faq-a"><p>온라인 신청이 완료되면 별도 방문 없이 당일 개통이 가능합니다.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">유심을 이미 갖고 있는데 바로 개통할 수 있나요? <span class="plus">+</span></button>
+        <div class="faq-a"><p>네, 유심을 이미 보유하고 계시다면 N플랫폼 접속 후 바로 인증과 요금제 선택 단계로 진행하실 수 있습니다.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-inner">
+      <h2>지금 편의점 유심 하나로,<br>선불폰 개통을 시작해보세요.</h2>
+      <div class="footer-links">
+        <a href="https://www.n-telecom.co.kr/bbangbbangtel" target="_blank" rel="noopener noreferrer">www.n-telecom.co.kr/bbangbbangtel</a>
+        <a href="http://빵빵통신.com">빵빵통신.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>빵빵통신 · KT·LG U+ 선불 유심 비대면 개통 플랫폼</span>
+      <span>요금제 정보는 예시이며 실제 안내와 다를 수 있습니다.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-item').forEach(function(item){
+  var q = item.querySelector('.faq-q');
+  var a = item.querySelector('.faq-a');
+  q.addEventListener('click', function(){
+    var isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(function(openItem){
+      if(openItem !== item){
+        openItem.classList.remove('open');
+        openItem.querySelector('.faq-a').style.maxHeight = null;
+      }
+    });
+    if(isOpen){
+      item.classList.remove('open');
+      a.style.maxHeight = null;
+    } else {
+      item.classList.add('open');
+      a.style.maxHeight = a.scrollHeight + 'px';
+    }
+  });
+});
+</script>
+
+</body>
+</html>
